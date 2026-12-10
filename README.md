@@ -61,6 +61,13 @@ python -m robotriage logs/cell_week.log --out reports  # triage it
 pytest -q
 ```
 
+Or install it, which also adds a `robotriage` command:
+
+```bash
+pip install -e ".[dev]"
+robotriage logs/cell_week.log --out reports
+```
+
 Options:
 
 - `--window 10`: how many seconds apart faults can be to count as one chain.

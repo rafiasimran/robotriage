@@ -3,7 +3,20 @@ name = "robotriage"
 version = "1.1.0"
 description = "Fault triage for robot cell logs: what stopped, why, and what to fix first"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+robotriage = "robotriage.__main__:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["robotriage"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
