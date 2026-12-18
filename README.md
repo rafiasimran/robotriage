@@ -4,7 +4,7 @@
 
 Automatic fault triage for a robot cell. It reads a week of machine logs and answers the three questions a maintenance team asks every Monday: **what stopped us, what actually caused it, and what should we fix first?**
 
-**[Live dashboard](https://rafiasimran.github.io/robotriage/)** · **[Latest report](reports/report.md)**, both updated every morning by GitHub Actions.
+**[Live dashboard](https://rafiasimran.github.io/robotriage/)** **demo:(robotraige-showcase.vercel.app)** · **[Latest report](reports/report.md)**, both updated every morning by GitHub Actions.
 
 ![Dashboard](docs/screenshot.png)
 
