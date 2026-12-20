@@ -1,0 +1,32 @@
+# Production showcase deployment
+
+Live: https://robotriage-showcase.vercel.app/
+Training: https://robotriage-showcase.vercel.app/training.html
+Health: https://robotriage-showcase.vercel.app/api/health
+
+## Source mapping
+
+The Vercel deployment is a lightweight, no-framework build. Copy these files into the deployment root:
+
+- `showcase/index.html` → `index.html`
+- `docs/training.html` → `training.html`
+- `showcase/api/report.mjs` → `api/report.mjs`
+- `api/{scenarios,run,compare,health}.py` → matching paths
+- `robotriage/{__init__,parse,triage,knowledge,simulate,training,training_server,web}.py` → matching paths
+- `.python-version`: `3.12`
+- `requirements.txt`: comment-only, standard library runtime
+
+The original production page was recovered from its deployed HTTP response, independently checked against the Vercel file SHA-1 `1aabb5cdac0564cb7ad21c081e2a2a62eaf8458d` and extended with links to the lab, preserving the original design and report workflow. The report handler's recovered validation logic was retained; its truncated final response/error-handling section was reconstructed against the observed response contract. No credentials are included. The optional REPORT_READ_TOKEN remains an environment variable.
+
+## Release verification
+
+Production deployment `dpl_BHHdyXyYyKrYvvfbLufF7t63MU7E` was rebuilt from tested preview `dpl_GXkaHeoX1n5vnGipxSejngraBrx8`. The original deployment `dpl_7bUPinyp21F8GHhx3Xz1Kj2JdUHc` is retained as rollback.
+
+- Homepage and training HTML: HTTP 200, production responses exactly match source.
+- Report: HTTP 200, observed original period, counters, issue labels and day series preserved (timestamp refreshed).
+- Scenarios: HTTP 200, 12 synthetic scenarios.
+- Health: HTTP 200, nominal task succeeds with 100% sample coverage; recording-gap task succeeds with 60% coverage but fails quality gate; comparison delta −1 step.
+- Run and comparison reject GET with HTTP 405. POST flows previously exercised locally; health runs the engine inside deployed Python runtime. No physical robot, VR headset, live drone or hardware-in-loop safety validation is implied.
+- MuJoCo benchmark is optional offline/CI only. The hosted training lab uses the deliberately small deterministic grid simulator, with no GPU or external model calls.
+
+Review branch is not merged into main. The public report continues to read main's existing report data.
