@@ -151,3 +151,5 @@ See [TRAINING_LAB.md](TRAINING_LAB.md) for commands, evidence and limitations.
 The optional MuJoCo benchmark adds headless, continuous physics simulation
 to the engineering preview. It is separate from the interactive grid demo.
 See [third-party attribution](THIRD_PARTY.md) and [lab documentation](TRAINING_LAB.md).
+
+**Verification:** [Test evidence and hosted preview](VERIFICATION.md).
