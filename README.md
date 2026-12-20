@@ -153,3 +153,6 @@ to the engineering preview. It is separate from the interactive grid demo.
 See [third-party attribution](THIRD_PARTY.md) and [lab documentation](TRAINING_LAB.md).
 
 **Verification:** [Test evidence and hosted preview](VERIFICATION.md).
+
+
+**Live showcase:** [RoboTriage](https://robotriage-showcase.vercel.app/) · [Training Lab](https://robotriage-showcase.vercel.app/training.html) · [Deployment and verification](showcase/README.md).
