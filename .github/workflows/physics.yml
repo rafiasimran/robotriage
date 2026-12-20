@@ -1,0 +1,28 @@
+name: Physics verification
+on:
+  push:
+    paths:
+      - "robotriage/physics.py"
+      - "tests/test_physics.py"
+      - "requirements-physics.txt"
+      - ".github/workflows/physics.yml"
+  pull_request:
+    paths:
+      - "robotriage/physics.py"
+      - "tests/test_physics.py"
+      - "requirements-physics.txt"
+      - ".github/workflows/physics.yml"
+permissions:
+  contents: read
+jobs:
+  headless-mujoco:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-physics.txt
+      - run: python -c "import mujoco; assert mujoco.__version__ == '3.3.7'"
+      - run: python -m unittest discover -s tests -p test_physics.py -v
+      - run: python -m robotriage.physics east east east east east east
