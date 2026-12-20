@@ -6,7 +6,8 @@ requires-python = ">=3.10"
 license = "MIT"
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=8.0", "Pillow>=10.0"]
+inspection = ["Pillow>=10.0"]
 
 [project.scripts]
 robotriage = "robotriage.__main__:main"
