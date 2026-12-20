@@ -139,3 +139,9 @@ Python · pytest · GitHub Actions · GitHub Pages · Chart.js
 ---
 
 Built by **Rafia Imran** · [GitHub profile](https://github.com/rafiasimran)
+
+## Engineering preview: incident-to-training and inspection evidence
+
+A local simulation lab and optional post-mission image-checklist QA adapter
+extend the existing fault-triage pipeline without changing the original CLI.
+See [TRAINING_LAB.md](TRAINING_LAB.md) for commands, evidence and limitations.
