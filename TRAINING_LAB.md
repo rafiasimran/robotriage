@@ -101,3 +101,17 @@ PLAYWRIGHT_PATH and CHROME_PATH for custom installed runtimes.
 
 No live hardware, certified training, production security, model training
 improvement or research novelty is asserted by this preview.
+
+## Physics benchmark and hosted preview
+
+The optional headless MuJoCo adapter uses the open-source MuJoCo 3.3.7 physics engine, with an original two-axis cart model and rigid barrier. It records position and velocity in SI units, contact substeps, travelled distance and a positive mechanical-work proxy. The model deliberately omits drive, battery, gravity and physical robot dynamics validation. It does not estimate electrical energy consumption or flight endurance.
+
+```sh
+pip install -r requirements-physics.txt
+python -m robotriage.physics east east east east east east
+python -m unittest discover -s tests -p test_physics.py -v
+```
+
+The hosted grid-training preview uses the same pure-Python episode engine through file-based Vercel WSGI functions in api/. It is synthetic-only, stateless and exposes no robot controls or uploaded logs. Only the pure-Python grid engine runs in the public preview; the headless physics benchmark runs locally or in CI. The Vercel preview packages docs/index.html as index.html, docs/data.json as data.json, and docs/training.html as training.html, together with api/ and the required robotriage modules. Do not replace the current production showcase until its existing deployment source has been recovered in full.
+
+See [THIRD_PARTY.md](THIRD_PARTY.md) for open-source dependencies and research provenance.
