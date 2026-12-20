@@ -30,3 +30,7 @@ Production deployment `dpl_BHHdyXyYyKrYvvfbLufF7t63MU7E` was rebuilt from tested
 - MuJoCo benchmark is optional offline/CI only. The hosted training lab uses the deliberately small deterministic grid simulator, with no GPU or external model calls.
 
 Review branch is not merged into main. The public report continues to read main's existing report data.
+
+## UI refresh
+
+Unified charcoal/amber navigation, accessible return links, a clear training entry, responsive mission control and a compact adjacent command pad. Existing reliability reporting, calculator, assessment, scenario controls, replay and export IDs are retained. Earlier browser smoke test verified movement (step 1, 100% coverage) and return navigation. Latest release: `dpl_5Nz7kUNPLUGVg5pUgj5jZTDxUnjB` from preview `dpl_3EbT4xHeSLnTnWS8gwYy5jQxqaqg`. Previous UI is recoverable via `dpl_BHHdyXyYyKrYvvfbLufF7t63MU7E`.
