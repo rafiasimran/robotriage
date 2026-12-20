@@ -8,6 +8,7 @@ license = "MIT"
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "Pillow>=10.0"]
 inspection = ["Pillow>=10.0"]
+physics = ["mujoco==3.3.7"]
 
 [project.scripts]
 robotriage = "robotriage.__main__:main"
