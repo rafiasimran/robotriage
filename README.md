@@ -145,3 +145,9 @@ Built by **Rafia Imran** · [GitHub profile](https://github.com/rafiasimran)
 A local simulation lab and optional post-mission image-checklist QA adapter
 extend the existing fault-triage pipeline without changing the original CLI.
 See [TRAINING_LAB.md](TRAINING_LAB.md) for commands, evidence and limitations.
+
+## Open-source physics integration
+
+The optional MuJoCo benchmark adds headless, continuous physics simulation
+to the engineering preview. It is separate from the interactive grid demo.
+See [third-party attribution](THIRD_PARTY.md) and [lab documentation](TRAINING_LAB.md).
