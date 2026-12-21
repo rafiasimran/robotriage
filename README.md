@@ -162,3 +162,7 @@ See [third-party attribution](THIRD_PARTY.md) and [lab documentation](TRAINING_L
 [Open the live manipulation lab](https://robotriage-showcase.vercel.app/arm.html) · [Model, test instructions and limitations](ARM_LAB.md).
 
 This review-branch extension implements an original two-link planar arm with analytic forward/inverse kinematics, geometric motion constraints, gravity-only holding-torque estimates, pick-and-place commands and replayable synthetic telemetry. A completed task can fail the independent recording-completeness check: the hosted nominal exercise captured 4/4 samples; the missing-telemetry exercise captured 2/4. Both completed the task in the live browser. Ten new unit/API tests passed. No real hardware, VR, full dynamics or robot safety certification is claimed.
+
+## Developmental learning lab
+
+[Learning experiment dashboard](https://robotriage-showcase.vercel.app/development.html) · [Research protocol and limitations](DEVELOPMENT_LAB.md). Compare a nominal prior, random, balanced and adaptive collection under matched probe budgets, with independent held-out testing. Original lightweight synthetic sliding model; no claim of quantum advantage or real robot operation.
