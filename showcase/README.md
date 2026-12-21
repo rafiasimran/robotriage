@@ -34,3 +34,9 @@ Review branch is not merged into main. The public report continues to read main'
 ## UI refresh
 
 Unified charcoal/amber navigation, accessible return links, a clear training entry, responsive mission control and a compact adjacent command pad. Existing reliability reporting, calculator, assessment, scenario controls, replay and export IDs are retained. Earlier browser smoke test verified movement (step 1, 100% coverage) and return navigation. Latest release: `dpl_5Nz7kUNPLUGVg5pUgj5jZTDxUnjB` from preview `dpl_3EbT4xHeSLnTnWS8gwYy5jQxqaqg`. Previous UI is recoverable via `dpl_BHHdyXyYyKrYvvfbLufF7t63MU7E`.
+
+## Manipulation lab release
+
+Live: https://robotriage-showcase.vercel.app/arm.html
+
+Additional source mappings: `docs/arm.html` → `arm.html`; `api/arm.py` and `robotriage/arm.py` → matching paths. Updated homepage and training page link to the manipulation lab. Production `dpl_6eGrXKm1sECeMX8uuXCmS1bo51FU` was rebuilt from ready preview `dpl_3VRU3eixgfEeUwpGx4Hk2Su7xEsM`; previous production `dpl_5Nz7kUNPLUGVg5pUgj5jZTDxUnjB` remains rollback. Preview homepage, cart training, manipulation, arm health, existing health and report returned HTTP 200. In the production browser, nominal and missing-telemetry pick-and-place both completed; respectively 4/4 and 2/4 samples, PASS and FAIL. Ten local automated unit/API tests passed; standalone browser test script was not run locally due to missing browser binary. Manual live browser check performed instead. See [ARM_LAB.md](../ARM_LAB.md) for assumptions. Main is unchanged.
