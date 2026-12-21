@@ -166,3 +166,7 @@ This review-branch extension implements an original two-link planar arm with ana
 ## Developmental learning lab
 
 [Learning experiment dashboard](https://robotriage-showcase.vercel.app/development.html) · [Research protocol and limitations](DEVELOPMENT_LAB.md). Compare a nominal prior, random, balanced and adaptive collection under matched probe budgets, with independent held-out testing. Original lightweight synthetic sliding model; no claim of quantum advantage or real robot operation.
+
+## Interactive workspace and reports
+
+[Live workspace](https://robotriage-showcase.vercel.app/) · [Architecture and evidence lifecycle](WORKSPACE.md). Cart, manipulation and learning labs support current-state PDF, CSV and JSON exports; undo/reset invalidate stale evidence. The reliability showcase also supports PDF and CSV. All results are simulation evidence, not real hardware validation.
