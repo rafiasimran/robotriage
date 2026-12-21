@@ -4,7 +4,7 @@
 
 Automatic fault triage for a robot cell. It reads a week of machine logs and answers the three questions a maintenance team asks every Monday: **what stopped us, what actually caused it, and what should we fix first?**
 
-**[Live dashboard](https://rafiasimran.github.io/robotriage/)** **[demo](robotriage-showcase.vercel.app)** · **[Latest report](reports/report.md)**, both updated every morning by GitHub Actions.
+**[Live dashboard](https://rafiasimran.github.io/robotriage/)** **[demo](https://robotriage-showcase.vercel.app/)** · **[Latest report](reports/report.md)**, both updated every morning by GitHub Actions.
 
 ![Dashboard](docs/screenshot.png)
 
@@ -156,3 +156,9 @@ See [third-party attribution](THIRD_PARTY.md) and [lab documentation](TRAINING_L
 
 
 **Live showcase:** [RoboTriage](https://robotriage-showcase.vercel.app/) · [Training Lab](https://robotriage-showcase.vercel.app/training.html) · [Deployment and verification](showcase/README.md).
+
+## Robot manipulation lab
+
+[Open the live manipulation lab](https://robotriage-showcase.vercel.app/arm.html) · [Model, test instructions and limitations](ARM_LAB.md).
+
+This review-branch extension implements an original two-link planar arm with analytic forward/inverse kinematics, geometric motion constraints, gravity-only holding-torque estimates, pick-and-place commands and replayable synthetic telemetry. A completed task can fail the independent recording-completeness check: the hosted nominal exercise captured 4/4 samples; the missing-telemetry exercise captured 2/4. Both completed the task in the live browser. Ten new unit/API tests passed. No real hardware, VR, full dynamics or robot safety certification is claimed.
