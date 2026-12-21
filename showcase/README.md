@@ -44,3 +44,7 @@ Additional source mappings: `docs/arm.html` → `arm.html`; `api/arm.py` and `ro
 ## Developmental learning release
 
 Live: https://robotriage-showcase.vercel.app/development.html. Additional mappings: `docs/development.html` → `development.html`, `robotriage/development.py` and `api/development.py` → matching paths. Tested preview `dpl_3eQvaUf9UCkqCj5dWZWiCo6hwZkJ`; production rebuilt as `dpl_5mQBhTNB3CZUvgoEfbfemcMYie23`, prior rollback `dpl_6eGrXKm1sECeMX8uuXCmS1bo51FU`. Preview root, all three lab pages, arm and cart health, report and learning API returned HTTP 200. Live browser default experiment completed; 12-probe/30% missing-capture rerun also completed, adaptive 100%, balanced 83.33%, random 93.06% on 72 held-out cases for seed 7. This single run is not evidence of superiority. 18 local unit/API tests passed; four optional MuJoCo tests skipped. See [protocol and limitations](../DEVELOPMENT_LAB.md). Main unchanged.
+
+## Interactive workspace release
+
+Production `dpl_4sAsYd3ke9Aydhkr6mx7cuWA7CaP` (READY) from corrected preview `dpl_GVXdp9AuMn7JEKjC1aZT43M7zmWd`. [Workspace architecture and source mapping](../WORKSPACE.md). 23 local tests passed, four optional MuJoCo tests skipped; frontend JS syntax checked and locally generated PDFs parsed. Browser verified arm/cart undo, arm reset, learning reset and back-navigation clearing old report state. Main remains unchanged. The report endpoint recomputes inputs before export; no persistent experiment storage or physical robot validation.
