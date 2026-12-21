@@ -15,6 +15,6 @@ $("config").onsubmit=e=>{e.preventDefault();run()};
 $("method").onchange=()=>{stopPath();inspect()};
 $("pathStep").oninput=()=>{stopPath();inspect(true)};
 $("playPath").onclick=()=>{if(!data)return;if(pathTimer){stopPath();return}$("pathStep").value=0;inspect(true);$("playPath").textContent="Pause trajectory";pathTimer=setInterval(()=>{const v=Number($("pathStep").value)+1;if(v>Number($("pathStep").max)){stopPath();return}$("pathStep").value=v;inspect(true)},420)};
-$("reset").onclick=()=>{$("config").reset();$("method").value="adaptive";clearResults()};
+$("reset").onclick=()=>{HTMLFormElement.prototype.reset.call($("config"));$("method").value="adaptive";clearResults()};
 for(const id of ["seed","budget","gap"])$(id).addEventListener("input",clearResults);
 clearResults();
