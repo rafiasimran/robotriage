@@ -1,6 +1,6 @@
-# Robot cell triage report: 15 Dec 2026 – 21 Dec 2026
+# Robot cell triage report: 16 Dec 2026 – 22 Dec 2026
 
-Log lines read: 4,158 · unreadable lines skipped: 10 · stoppages found: 45 · total downtime: 6 h 29 min
+Log lines read: 4,157 · unreadable lines skipped: 10 · stoppages found: 45 · total downtime: 5 h 53 min
 
 ## Fix these first
 
@@ -8,9 +8,9 @@ Ranked by production time lost. Downtime of follow-on faults is counted under th
 
 | # | Fault | Where | Times | Downtime | of which caused on other machines |
 |---|---|---|---|---|---|
-| 1 | E-GRIP-01 Gripper vacuum below threshold | R2 | 24 | 2 h 13 min | – |
-| 2 | E-PWR-01 Supply voltage dip | PLC | 2 | 1 h 48 min | 1 h 41 min |
-| 3 | E-JNT-03 Joint 3 over-temperature | R4 | 3 | 1 h 33 min | – |
+| 1 | E-GRIP-01 Gripper vacuum below threshold | R2 | 24 | 2 h 8 min | – |
+| 2 | E-PWR-01 Supply voltage dip | PLC | 2 | 1 h 38 min | 1 h 32 min |
+| 3 | E-JNT-03 Joint 3 over-temperature | R4 | 3 | 1 h 9 min | – |
 | 4 | E-COLL-01 Collision detected | R1 | 1 | 25 min | – |
 | 5 | E-CONV-01 Conveyor jam | CV1 | 3 | 20 min | – |
 
@@ -22,8 +22,8 @@ Ranked by production time lost. Downtime of follow-on faults is counted under th
 
 ## One cause, many alarms
 
-- **Thu 17 Dec 06:01:06**: E-PWR-01 Supply voltage dip on PLC was followed within 3.6 s by R1 (E-COMM-02), R4 (E-COMM-02), R3 (E-COMM-02). Treat it as one problem: 53 min of downtime in total.
-- **Sun 20 Dec 22:03:02**: E-PWR-01 Supply voltage dip on PLC was followed within 4.0 s by R1 (E-COMM-02), R4 (E-COMM-02), R3 (E-COMM-02). Treat it as one problem: 55 min of downtime in total.
+- **Fri 18 Dec 06:05:46**: E-PWR-01 Supply voltage dip on PLC was followed within 3.2 s by R3 (E-COMM-02), R1 (E-COMM-02), R4 (E-COMM-02). Treat it as one problem: 52 min of downtime in total.
+- **Mon 21 Dec 06:02:42**: E-PWR-01 Supply voltage dip on PLC was followed within 3.2 s by R1 (E-COMM-02), R3 (E-COMM-02), R4 (E-COMM-02). Treat it as one problem: 45 min of downtime in total.
 
 ### Which faults spread, learned from this log
 
@@ -31,7 +31,7 @@ Chains above are started by the list in knowledge.py. This table checks that lis
 
 | Fault | Times | Followed by another stop | Lift over chance | Spreads? | In knowledge.py |
 |---|---|---|---|---|---|
-| E-PWR-01 Supply voltage dip | 2 | 2 | 1274.9x | yes | yes |
+| E-PWR-01 Supply voltage dip | 2 | 2 | 1239.9x | yes | yes |
 | E-COMM-02 Fieldbus timeout | 6 | 0 | 0.0x | no | yes |
 
 ## Getting worse
@@ -43,8 +43,8 @@ Chains above are started by the list in knowledge.py. This table checks that lis
 | Machine | Available | Stops | Mean time between failures | Mean time to repair |
 |---|---|---|---|---|
 | CV1 | 99.8 % | 3 | 55.8 h | 6.6 min |
-| PLC | 99.9 % | 2 | 83.9 h | 3.8 min |
-| R1 | 99.4 % | 3 | 55.6 h | 20.9 min |
-| R2 | 98.6 % | 29 | 5.7 h | 4.9 min |
-| R3 | 99.7 % | 2 | 83.6 h | 16.9 min |
-| R4 | 98.8 % | 6 | 27.6 h | 20.6 min |
+| PLC | 99.9 % | 2 | 83.9 h | 2.5 min |
+| R1 | 99.5 % | 5 | 33.4 h | 11.0 min |
+| R2 | 98.7 % | 24 | 6.9 h | 5.4 min |
+| R3 | 99.6 % | 5 | 33.4 h | 7.6 min |
+| R4 | 98.9 % | 6 | 27.7 h | 17.8 min |

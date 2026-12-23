@@ -1,10 +1,10 @@
 {
   "source": "simulated.log",
-  "period": "15 Dec 2026 \u2013 21 Dec 2026",
-  "lines_ok": 4158,
+  "period": "16 Dec 2026 \u2013 22 Dec 2026",
+  "lines_ok": 4157,
   "lines_broken": 10,
   "n_stops": 45,
-  "downtime_min": 389.4,
+  "downtime_min": 353.4,
   "planned_min": 0.0,
   "stopped_in_planned_min": 0.0,
   "inferred_ends": 0,
@@ -16,9 +16,9 @@
         "R2"
       ],
       "count": 24,
-      "own_min": 133.4,
+      "own_min": 128.5,
       "caused_min": 0.0,
-      "total_min": 133.4
+      "total_min": 128.5
     },
     {
       "code": "E-PWR-01",
@@ -26,9 +26,9 @@
         "PLC"
       ],
       "count": 2,
-      "own_min": 7.5,
-      "caused_min": 100.8,
-      "total_min": 108.3
+      "own_min": 5.0,
+      "caused_min": 92.5,
+      "total_min": 97.6
     },
     {
       "code": "E-JNT-03",
@@ -36,9 +36,9 @@
         "R4"
       ],
       "count": 3,
-      "own_min": 93.1,
+      "own_min": 68.7,
       "caused_min": 0.0,
-      "total_min": 93.1
+      "total_min": 68.7
     },
     {
       "code": "E-COLL-01",
@@ -56,28 +56,33 @@
         "CV1"
       ],
       "count": 3,
-      "own_min": 19.8,
+      "own_min": 19.9,
       "caused_min": 0.0,
-      "total_min": 19.8
+      "total_min": 19.9
     },
     {
       "code": "E-SAFE-01",
       "devices": [
-        "R2",
+        "R1",
+        "R3",
         "R4"
       ],
       "count": 6,
-      "own_min": 9.9,
+      "own_min": 13.9,
       "caused_min": 0.0,
-      "total_min": 9.9
+      "total_min": 13.9
     }
   ],
   "cascades": [
     {
-      "start": "Thu 17 Dec 06:01:06",
+      "start": "Fri 18 Dec 06:05:46",
       "root_device": "PLC",
       "root_code": "E-PWR-01",
       "followers": [
+        {
+          "device": "R3",
+          "code": "E-COMM-02"
+        },
         {
           "device": "R1",
           "code": "E-COMM-02"
@@ -85,17 +90,13 @@
         {
           "device": "R4",
           "code": "E-COMM-02"
-        },
-        {
-          "device": "R3",
-          "code": "E-COMM-02"
         }
       ],
-      "spread_s": 3.6,
-      "minutes": 53.0
+      "spread_s": 3.2,
+      "minutes": 52.1
     },
     {
-      "start": "Sun 20 Dec 22:03:02",
+      "start": "Mon 21 Dec 06:02:42",
       "root_device": "PLC",
       "root_code": "E-PWR-01",
       "followers": [
@@ -104,16 +105,16 @@
           "code": "E-COMM-02"
         },
         {
-          "device": "R4",
+          "device": "R3",
           "code": "E-COMM-02"
         },
         {
-          "device": "R3",
+          "device": "R4",
           "code": "E-COMM-02"
         }
       ],
-      "spread_s": 4.0,
-      "minutes": 55.3
+      "spread_s": 3.2,
+      "minutes": 45.4
     }
   ],
   "chains_from": "the list in knowledge.py",
@@ -123,7 +124,7 @@
       "count": 2,
       "followed": 2,
       "share": 1.0,
-      "lift": 1274.9,
+      "lift": 1239.9,
       "spreads": true,
       "in_knowledge": true
     },
@@ -148,10 +149,10 @@
   "availability": {
     "CV1": 99.8,
     "PLC": 99.9,
-    "R1": 99.4,
-    "R2": 98.6,
-    "R3": 99.7,
-    "R4": 98.8
+    "R1": 99.5,
+    "R2": 98.7,
+    "R3": 99.6,
+    "R4": 98.9
   },
   "mtbf": {
     "CV1": {
@@ -162,36 +163,36 @@
     "PLC": {
       "stops": 2,
       "mtbf_h": 83.9,
-      "mttr_min": 3.8
+      "mttr_min": 2.5
     },
     "R1": {
-      "stops": 3,
-      "mtbf_h": 55.6,
-      "mttr_min": 20.9
+      "stops": 5,
+      "mtbf_h": 33.4,
+      "mttr_min": 11.0
     },
     "R2": {
-      "stops": 29,
-      "mtbf_h": 5.7,
-      "mttr_min": 4.9
+      "stops": 24,
+      "mtbf_h": 6.9,
+      "mttr_min": 5.4
     },
     "R3": {
-      "stops": 2,
-      "mtbf_h": 83.6,
-      "mttr_min": 16.9
+      "stops": 5,
+      "mtbf_h": 33.4,
+      "mttr_min": 7.6
     },
     "R4": {
       "stops": 6,
-      "mtbf_h": 27.6,
-      "mttr_min": 20.6
+      "mtbf_h": 27.7,
+      "mttr_min": 17.8
     }
   },
   "stops_per_day": {
-    "2026-12-15": 3,
     "2026-12-16": 3,
-    "2026-12-17": 7,
-    "2026-12-18": 6,
-    "2026-12-19": 7,
-    "2026-12-20": 11,
-    "2026-12-21": 8
+    "2026-12-17": 3,
+    "2026-12-18": 7,
+    "2026-12-19": 5,
+    "2026-12-20": 7,
+    "2026-12-21": 11,
+    "2026-12-22": 9
   }
 }
