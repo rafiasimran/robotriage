@@ -1,6 +1,6 @@
-# Robot cell triage report: 18 Dec 2026 – 24 Dec 2026
+# Robot cell triage report: 19 Dec 2026 – 26 Dec 2026
 
-Log lines read: 4,158 · unreadable lines skipped: 10 · stoppages found: 46 · total downtime: 6 h 2 min
+Log lines read: 4,160 · unreadable lines skipped: 10 · stoppages found: 45 · total downtime: 6 h 10 min
 
 ## Fix these first
 
@@ -8,11 +8,11 @@ Ranked by production time lost. Downtime of follow-on faults is counted under th
 
 | # | Fault | Where | Times | Downtime | of which caused on other machines |
 |---|---|---|---|---|---|
-| 1 | E-GRIP-01 Gripper vacuum below threshold | R2 | 25 | 2 h 14 min | – |
-| 2 | E-PWR-01 Supply voltage dip | PLC | 2 | 1 h 42 min | 1 h 36 min |
-| 3 | E-JNT-03 Joint 3 over-temperature | R4 | 3 | 1 h 11 min | – |
+| 1 | E-GRIP-01 Gripper vacuum below threshold | R2 | 25 | 2 h 18 min | – |
+| 2 | E-PWR-01 Supply voltage dip | PLC | 2 | 1 h 39 min | 1 h 33 min |
+| 3 | E-JNT-03 Joint 3 over-temperature | R4 | 3 | 1 h 24 min | – |
 | 4 | E-COLL-01 Collision detected | R1 | 1 | 25 min | – |
-| 5 | E-CONV-01 Conveyor jam | CV1 | 3 | 20 min | – |
+| 5 | E-CONV-01 Conveyor jam | CV1 | 2 | 16 min | – |
 
 **First checks for E-GRIP-01 (Gripper vacuum below threshold):**
 
@@ -22,8 +22,8 @@ Ranked by production time lost. Downtime of follow-on faults is counted under th
 
 ## One cause, many alarms
 
-- **Sun 20 Dec 22:03:57**: E-PWR-01 Supply voltage dip on PLC was followed within 3.8 s by R3 (E-COMM-02), R4 (E-COMM-02), R1 (E-COMM-02). Treat it as one problem: 54 min of downtime in total.
-- **Wed 23 Dec 06:02:58**: E-PWR-01 Supply voltage dip on PLC was followed within 2.3 s by R4 (E-COMM-02), R1 (E-COMM-02), R3 (E-COMM-02). Treat it as one problem: 47 min of downtime in total.
+- **Mon 21 Dec 14:05:58**: E-PWR-01 Supply voltage dip on PLC was followed within 3.4 s by R3 (E-COMM-02), R1 (E-COMM-02), R4 (E-COMM-02). Treat it as one problem: 51 min of downtime in total.
+- **Thu 24 Dec 14:03:14**: E-PWR-01 Supply voltage dip on PLC was followed within 3.2 s by R3 (E-COMM-02), R1 (E-COMM-02), R4 (E-COMM-02). Treat it as one problem: 48 min of downtime in total.
 
 ### Which faults spread, learned from this log
 
@@ -31,21 +31,20 @@ Chains above are started by the list in knowledge.py. This table checks that lis
 
 | Fault | Times | Followed by another stop | Lift over chance | Spreads? | In knowledge.py |
 |---|---|---|---|---|---|
-| E-PWR-01 Supply voltage dip | 2 | 2 | 1257.8x | yes | yes |
+| E-PWR-01 Supply voltage dip | 2 | 2 | 1340.8x | yes | yes |
 | E-COMM-02 Fieldbus timeout | 6 | 0 | 0.0x | no | yes |
 
 ## Getting worse
 
-- **R2 E-GRIP-01 Gripper vacuum below threshold**: 7 times in the first half of the period, 18 in the second half. Likely: worn suction cup. Plan maintenance before it turns into a long stop.
-- **R3 E-SAFE-01 Light curtain tripped**: 1 time in the first half of the period, 3 in the second half. Likely: operator entered the cell. Plan maintenance before it turns into a long stop.
+- **R2 E-GRIP-01 Gripper vacuum below threshold**: 4 times in the first half of the period, 21 in the second half. Likely: worn suction cup. Plan maintenance before it turns into a long stop.
 
 ## Availability, time between failures and time to repair
 
 | Machine | Available | Stops | Mean time between failures | Mean time to repair |
 |---|---|---|---|---|
-| CV1 | 99.8 % | 3 | 55.8 h | 6.8 min |
-| PLC | 99.9 % | 2 | 83.9 h | 2.8 min |
-| R1 | 99.4 % | 4 | 41.7 h | 14.6 min |
-| R2 | 98.7 % | 26 | 6.4 h | 5.2 min |
-| R3 | 99.6 % | 6 | 27.9 h | 6.5 min |
-| R4 | 99.0 % | 5 | 33.2 h | 20.6 min |
+| CV1 | 99.8 % | 2 | 83.9 h | 7.8 min |
+| PLC | 99.9 % | 2 | 84.0 h | 3.2 min |
+| R1 | 99.5 % | 3 | 55.7 h | 18.2 min |
+| R2 | 98.6 % | 26 | 6.4 h | 5.4 min |
+| R3 | 99.6 % | 3 | 55.8 h | 12.6 min |
+| R4 | 98.9 % | 9 | 18.5 h | 12.9 min |

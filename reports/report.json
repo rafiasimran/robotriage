@@ -1,10 +1,10 @@
 {
   "source": "simulated.log",
-  "period": "18 Dec 2026 \u2013 24 Dec 2026",
-  "lines_ok": 4158,
+  "period": "19 Dec 2026 \u2013 26 Dec 2026",
+  "lines_ok": 4160,
   "lines_broken": 10,
-  "n_stops": 46,
-  "downtime_min": 361.9,
+  "n_stops": 45,
+  "downtime_min": 369.8,
   "planned_min": 0.0,
   "stopped_in_planned_min": 0.0,
   "inferred_ends": 0,
@@ -16,9 +16,9 @@
         "R2"
       ],
       "count": 25,
-      "own_min": 134.1,
+      "own_min": 137.6,
       "caused_min": 0.0,
-      "total_min": 134.1
+      "total_min": 137.6
     },
     {
       "code": "E-PWR-01",
@@ -26,9 +26,9 @@
         "PLC"
       ],
       "count": 2,
-      "own_min": 5.5,
-      "caused_min": 96.0,
-      "total_min": 101.5
+      "own_min": 6.4,
+      "caused_min": 92.7,
+      "total_min": 99.1
     },
     {
       "code": "E-JNT-03",
@@ -36,9 +36,9 @@
         "R4"
       ],
       "count": 3,
-      "own_min": 70.8,
+      "own_min": 83.7,
       "caused_min": 0.0,
-      "total_min": 70.8
+      "total_min": 83.7
     },
     {
       "code": "E-COLL-01",
@@ -55,27 +55,27 @@
       "devices": [
         "CV1"
       ],
-      "count": 3,
-      "own_min": 20.3,
+      "count": 2,
+      "own_min": 15.7,
       "caused_min": 0.0,
-      "total_min": 20.3
+      "total_min": 15.7
     },
     {
       "code": "E-SAFE-01",
       "devices": [
-        "R1",
         "R2",
-        "R3"
+        "R3",
+        "R4"
       ],
       "count": 6,
-      "own_min": 10.3,
+      "own_min": 8.7,
       "caused_min": 0.0,
-      "total_min": 10.3
+      "total_min": 8.7
     }
   ],
   "cascades": [
     {
-      "start": "Sun 20 Dec 22:03:57",
+      "start": "Mon 21 Dec 14:05:58",
       "root_device": "PLC",
       "root_code": "E-PWR-01",
       "followers": [
@@ -84,24 +84,24 @@
           "code": "E-COMM-02"
         },
         {
-          "device": "R4",
+          "device": "R1",
           "code": "E-COMM-02"
         },
         {
-          "device": "R1",
+          "device": "R4",
           "code": "E-COMM-02"
         }
       ],
-      "spread_s": 3.8,
-      "minutes": 54.4
+      "spread_s": 3.4,
+      "minutes": 50.8
     },
     {
-      "start": "Wed 23 Dec 06:02:58",
+      "start": "Thu 24 Dec 14:03:14",
       "root_device": "PLC",
       "root_code": "E-PWR-01",
       "followers": [
         {
-          "device": "R4",
+          "device": "R3",
           "code": "E-COMM-02"
         },
         {
@@ -109,12 +109,12 @@
           "code": "E-COMM-02"
         },
         {
-          "device": "R3",
+          "device": "R4",
           "code": "E-COMM-02"
         }
       ],
-      "spread_s": 2.3,
-      "minutes": 47.1
+      "spread_s": 3.2,
+      "minutes": 48.2
     }
   ],
   "chains_from": "the list in knowledge.py",
@@ -124,7 +124,7 @@
       "count": 2,
       "followed": 2,
       "share": 1.0,
-      "lift": 1257.8,
+      "lift": 1340.8,
       "spreads": true,
       "in_knowledge": true
     },
@@ -142,63 +142,57 @@
     {
       "device": "R2",
       "code": "E-GRIP-01",
-      "first_half": 7,
-      "second_half": 18
-    },
-    {
-      "device": "R3",
-      "code": "E-SAFE-01",
-      "first_half": 1,
-      "second_half": 3
+      "first_half": 4,
+      "second_half": 21
     }
   ],
   "availability": {
     "CV1": 99.8,
     "PLC": 99.9,
-    "R1": 99.4,
-    "R2": 98.7,
+    "R1": 99.5,
+    "R2": 98.6,
     "R3": 99.6,
-    "R4": 99.0
+    "R4": 98.9
   },
   "mtbf": {
     "CV1": {
-      "stops": 3,
-      "mtbf_h": 55.8,
-      "mttr_min": 6.8
+      "stops": 2,
+      "mtbf_h": 83.9,
+      "mttr_min": 7.8
     },
     "PLC": {
       "stops": 2,
-      "mtbf_h": 83.9,
-      "mttr_min": 2.8
+      "mtbf_h": 84.0,
+      "mttr_min": 3.2
     },
     "R1": {
-      "stops": 4,
-      "mtbf_h": 41.7,
-      "mttr_min": 14.6
+      "stops": 3,
+      "mtbf_h": 55.7,
+      "mttr_min": 18.2
     },
     "R2": {
       "stops": 26,
       "mtbf_h": 6.4,
-      "mttr_min": 5.2
+      "mttr_min": 5.4
     },
     "R3": {
-      "stops": 6,
-      "mtbf_h": 27.9,
-      "mttr_min": 6.5
+      "stops": 3,
+      "mtbf_h": 55.8,
+      "mttr_min": 12.6
     },
     "R4": {
-      "stops": 5,
-      "mtbf_h": 33.2,
-      "mttr_min": 20.6
+      "stops": 9,
+      "mtbf_h": 18.5,
+      "mttr_min": 12.9
     }
   },
   "stops_per_day": {
-    "2026-12-18": 1,
-    "2026-12-19": 4,
-    "2026-12-20": 8,
-    "2026-12-21": 7,
-    "2026-12-22": 6,
-    "2026-12-23": 11,
-    "2026-12-24": 9
+    "2026-12-19": 2,
+    "2026-12-20": 3,
+    "2026-12-21": 8,
+    "2026-12-22": 7,
+    "2026-12-23": 7,
+    "2026-12-24": 10,
+    "2026-12-25": 8
   }
 }
